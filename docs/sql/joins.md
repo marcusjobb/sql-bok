@@ -141,12 +141,12 @@ LEFT JOIN Anstälid c ON c.id = a.chef_id;
 
 ```mermaid
 erDiagram
-    Anstälid {
+    Anstallid {
         int id PK
         string namn
         int chef_id FK
     }
-    Anstälid ||--o{ Anstälid : "rapporterar till"
+    Anstallid ||--o{ Anstallid : "rapporterar till"
 ```
 
 ---

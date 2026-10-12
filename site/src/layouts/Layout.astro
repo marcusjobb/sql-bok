@@ -18,7 +18,7 @@ interface Props {
 
 const {
   title,
-  description = 'Git-boken av Marcus Ackre Medina',
+  description = 'SQL-boken av Marcus Ackre Medina',
   entry,
   prevUrl,
   prevTitle,
@@ -26,7 +26,7 @@ const {
   nextTitle,
 } = Astro.props;
 
-const siteTitle = 'Git bok';
+const siteTitle = 'SQL bok';
 const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://marcusjobb.github.io');
 
 const entryIdNorm = entry?.id?.replace(/\.mdx?$/, '').replace(/\/index$/, '').replace(/^index$/, '') ?? null;
@@ -69,7 +69,7 @@ const jsonLd = {
       "publisher": { "@type": "Person", "@id": "https://marcusjobb.github.io/#person", "name": AUTHOR.name },
       ...(!isHome ? {
         "educationalLevel": "Yrkeshögskola",
-        "teaches": ["Git", "Versionshantering", "GitHub", "Branching", "Merge-konflikter"],
+        "teaches": ["SQL", "MySQL", "PostgreSQL", "SQLite", "SQL Server", "Normalisering", "Databaser"],
         "audience": { "@type": "EducationalAudience", "educationalRole": "student", "audienceType": "Yrkeshögskolestuderande i mjukvaruutveckling" },
         "isPartOf": { "@type": "WebSite", "name": "YH-böcker av Marcus Ackre Medina", "url": "https://marcusjobb.github.io/" },
         "license": "https://creativecommons.org/licenses/by-nc/4.0/",
@@ -104,14 +104,14 @@ const jsonLd = {
   <meta property="og:type" content="article">
   <meta property="og:site_name" content={siteTitle}>
   <meta property="og:locale" content="sv_SE">
-  <meta property="og:image" content="https://marcusjobb.github.io/git-bok/og-image.png">
+  <meta property="og:image" content="https://marcusjobb.github.io/sql-bok/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content={fullTitle}>
   <meta name="twitter:description" content={description}>
-  <meta name="twitter:image" content="https://marcusjobb.github.io/git-bok/og-image.png">
+  <meta name="twitter:image" content="https://marcusjobb.github.io/sql-bok/og-image.png">
 
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
@@ -148,9 +148,9 @@ const jsonLd = {
   <main class="main" id="main-content">
     {isHome && (
       <section class="hero">
-        <span class="hero-badge">Git · GitHub · NionIT</span>
-        <h1 class="hero-title">Git-boken</h1>
-        <p class="hero-sub">En komplett guide till Git av Marcus Ackre Medina — från grunder till branching-strategier och GitHub Actions.</p>
+        <span class="hero-badge">MySQL · PostgreSQL · SQLite · SQL Server</span>
+        <h1 class="hero-title">SQL-boken</h1>
+        <p class="hero-sub">Ett dialektneutralt uppslagsverk i SQL av Marcus Ackre Medina — standard SQL som grund, djupgående jämförelser per databas.</p>
         <div class="hero-actions">
           {nextUrl && <a href={nextUrl} class="btn-primary">Börja läsa →</a>}
           <a href={`${base}/ordlista/`} class="btn-secondary">Ordlista</a>
