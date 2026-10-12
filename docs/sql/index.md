@@ -19,6 +19,7 @@ Dialekter    = variationer, tillägg och begränsningar per databas
 | [CRUD](crud/) | SELECT, INSERT, UPDATE, DELETE |
 | [Joins](joins/) | INNER, LEFT, RIGHT, FULL OUTER, CROSS, SELF |
 | [Aggregation](aggregation/) | COUNT, SUM, AVG, MIN, MAX, GROUP BY, HAVING |
+| [Beräkningar](berakningar/) | Aritmetik, strängfunktioner, datumberäkningar, CASE, COALESCE |
 | [Underfrågor](underfragor/) | Subqueries, correlated subqueries, EXISTS |
 | [Vyer](vyer/) | CREATE VIEW, uppdateringsbara vyer |
 | [Index](index-sidor/) | CREATE INDEX, sammansatta index, när index hjälper |
