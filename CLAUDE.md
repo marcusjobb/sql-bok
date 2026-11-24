@@ -1,4 +1,4 @@
-# git-bok
+# sql-bok
 
 ## Länkar mellan sidor
 
