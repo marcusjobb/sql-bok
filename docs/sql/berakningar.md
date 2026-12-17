@@ -195,14 +195,14 @@ SELECT DATEADD(MONTH, 1, GETDATE());
 
 ```sql
 -- År, månad, dag
-SELECT YEAR(datum), MONTH(datum), DAY(datum) FROM Order;    -- MySQL, SQL Server
-SELECT EXTRACT(YEAR FROM datum) FROM Order;                  -- PostgreSQL, MySQL
-SELECT strftime('%Y', datum) FROM Order;                     -- SQLite
+SELECT YEAR(datum), MONTH(datum), DAY(datum) FROM Orders;    -- MySQL, SQL Server
+SELECT EXTRACT(YEAR FROM datum) FROM Orders;                  -- PostgreSQL, MySQL
+SELECT strftime('%Y', datum) FROM Orders;                     -- SQLite
 
 -- Veckodag
-SELECT DAYOFWEEK(datum) FROM Order;    -- MySQL (1=söndag)
-SELECT EXTRACT(DOW FROM datum) FROM Order; -- PostgreSQL (0=söndag)
-SELECT DATEPART(WEEKDAY, datum) FROM Order; -- SQL Server
+SELECT DAYOFWEEK(datum) FROM Orders;    -- MySQL (1=söndag)
+SELECT EXTRACT(DOW FROM datum) FROM Orders; -- PostgreSQL (0=söndag)
+SELECT DATEPART(WEEKDAY, datum) FROM Orders; -- SQL Server
 ```
 
 ---

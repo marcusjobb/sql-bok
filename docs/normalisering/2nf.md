@@ -41,15 +41,15 @@ Primärnyckeln är `(order_id, produkt)`.
 ## Lösningen — dela upp tabellen
 
 ```sql
--- Order-tabell (kunden hör till ordern, inte orderraden)
-CREATE TABLE Order (
+-- Orders-tabell (kunden hör till ordern, inte orderraden)
+CREATE TABLE Orders (
     id      INTEGER PRIMARY KEY,
     kund_id INTEGER REFERENCES Kund(id)
 );
 
 -- Produkt hör till orderraden
 CREATE TABLE OrderRad (
-    order_id   INTEGER REFERENCES Order(id),
+    order_id   INTEGER REFERENCES Orders(id),
     produkt    TEXT,
     PRIMARY KEY (order_id, produkt)
 );
@@ -64,7 +64,7 @@ CREATE TABLE Kund (
 
 Nu beror varje kolumn på hela sin primärnyckel:
 - I `Kund`: `namn` och `stad` beror på `id` ✅
-- I `Order`: `kund_id` beror på `id` ✅
+- I `Orders`: `kund_id` beror på `id` ✅
 - I `OrderRad`: ingenting annat — hela primärnyckeln definierar raden ✅
 
 ---
@@ -78,7 +78,7 @@ erDiagram
         string namn
         string stad
     }
-    Order {
+    Orders {
         int id PK
         int kund_id FK
     }
@@ -86,8 +86,8 @@ erDiagram
         int order_id PK, FK
         string produkt PK
     }
-    Kund ||--o{ Order : "lägger"
-    Order ||--|{ OrderRad : "innehåller"
+    Kund ||--o{ Orders : "lägger"
+    Orders ||--|{ OrderRad : "innehåller"
 ```
 
 ---

@@ -12,7 +12,7 @@ En join kombinerar rader från två (eller fler) tabeller baserat på ett villko
 ```mermaid
 flowchart LR
     A["Kund\n(kund_id, namn)"]
-    B["Order\n(order_id, kund_id, datum)"]
+    B["Orders\n(order_id, kund_id, datum)"]
     A -->|kund_id| B
 ```
 
@@ -25,7 +25,7 @@ Returnerar bara rader som har en matchning i **båda** tabellerna.
 ```sql
 SELECT k.namn, o.datum
 FROM   Kund k
-INNER JOIN Order o ON o.kund_id = k.id;
+INNER JOIN Orders o ON o.kund_id = k.id;
 ```
 
 Kunder utan order visas inte. Orders utan kund visas inte.
@@ -34,7 +34,7 @@ Kunder utan order visas inte. Orders utan kund visas inte.
 -- Kortform — INNER är standard och kan utelämnas
 SELECT k.namn, o.datum
 FROM   Kund k
-JOIN   Order o ON o.kund_id = k.id;
+JOIN   Orders o ON o.kund_id = k.id;
 ```
 
 **Alla fyra databaserna** stödjer `INNER JOIN` med identisk syntax.
@@ -48,7 +48,7 @@ Returnerar alla rader från vänstra tabellen — även de utan matchning höger
 ```sql
 SELECT k.namn, o.datum
 FROM   Kund k
-LEFT JOIN Order o ON o.kund_id = k.id;
+LEFT JOIN Orders o ON o.kund_id = k.id;
 ```
 
 Kunder utan order visas — med `NULL` i orderkolumnerna. Använd detta när du vill se **alla** i en grupp, inklusive de utan koppling.
@@ -57,7 +57,7 @@ Kunder utan order visas — med `NULL` i orderkolumnerna. Använd detta när du 
 -- Hitta kunder som INTE har lagt någon order
 SELECT k.namn
 FROM   Kund k
-LEFT JOIN Order o ON o.kund_id = k.id
+LEFT JOIN Orders o ON o.kund_id = k.id
 WHERE  o.id IS NULL;
 ```
 
@@ -70,7 +70,7 @@ Spegeln av LEFT JOIN — alla rader från höger tabell visas.
 ```sql
 SELECT k.namn, o.datum
 FROM   Kund k
-RIGHT JOIN Order o ON o.kund_id = k.id;
+RIGHT JOIN Orders o ON o.kund_id = k.id;
 ```
 
 {: .note }
@@ -88,7 +88,7 @@ Returnerar alla rader från **båda** tabellerna — med NULL där matchning sak
 -- Standard SQL
 SELECT k.namn, o.datum
 FROM   Kund k
-FULL OUTER JOIN Order o ON o.kund_id = k.id;
+FULL OUTER JOIN Orders o ON o.kund_id = k.id;
 ```
 
 | Databas | Stöd |
@@ -102,13 +102,13 @@ FULL OUTER JOIN Order o ON o.kund_id = k.id;
 -- MySQL-workaround med UNION
 SELECT k.namn, o.datum
 FROM   Kund k
-LEFT JOIN Order o ON o.kund_id = k.id
+LEFT JOIN Orders o ON o.kund_id = k.id
 
 UNION
 
 SELECT k.namn, o.datum
 FROM   Kund k
-RIGHT JOIN Order o ON o.kund_id = k.id
+RIGHT JOIN Orders o ON o.kund_id = k.id
 WHERE  k.id IS NULL;
 ```
 
@@ -134,9 +134,9 @@ En tabell joinar med sig själv — vanligt för hierarkiska strukturer.
 
 ```sql
 -- Anställd och deras chef (chef_id pekar tillbaka på samma tabell)
-SELECT a.namn AS anstälid, c.namn AS chef
-FROM   Anstälid a
-LEFT JOIN Anstälid c ON c.id = a.chef_id;
+SELECT a.namn AS anställd, c.namn AS chef
+FROM   Anställd a
+LEFT JOIN Anställd c ON c.id = a.chef_id;
 ```
 
 ```mermaid

@@ -76,6 +76,6 @@ Lösningen är densamma — en rad per produkt.
 Ställ dig dessa frågor om varje kolumn:
 
 - Innehåller den en lista? → Brott mot 1NF
-- Innehåller den flera saker separerade med komma, semikolon eller sladdar? → Brott mot 1NF
+- Innehåller den flera saker separerade med komma, semikolon eller snedstreck? → Brott mot 1NF
 - Har tabellen kolumner som `telefon_1`, `telefon_2`, `telefon_3`? → Brott mot 1NF
 - Är varje rad unik? → Krävs för 1NF

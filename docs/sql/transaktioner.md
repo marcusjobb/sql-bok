@@ -76,7 +76,7 @@ Skapar en återgångspunkt inne i en transaktion — du kan rulla tillbaka till 
 
 ```sql
 BEGIN;
-    INSERT INTO Order (kund_id) VALUES (1);
+    INSERT INTO Orders (kund_id) VALUES (1);
     SAVEPOINT efter_order;
 
     INSERT INTO OrderRad (order_id, produkt_id, antal) VALUES (1, 5, 2);

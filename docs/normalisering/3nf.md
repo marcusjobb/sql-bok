@@ -18,18 +18,18 @@ Enkelt sagt: varje kolumn ska berätta något om nyckeln — inte om en annan ko
 
 ## Problemet — transitivt beroende
 
-| anstälid_id | namn | avdelning_kod | avdelning_namn |
+| anställd_id | namn | avdelning_kod | avdelning_namn |
 |-------------|------|--------------|----------------|
 | 1 | Bella | MARK | Marknadsföring |
 | 2 | Carlos | IT | IT-avdelningen |
 | 3 | Diana | MARK | Marknadsföring |
 
-Primärnyckel: `anstälid_id`.
+Primärnyckel: `anställd_id`.
 
-`avdelning_kod` beror på `anstälid_id` ✅  
-`avdelning_namn` beror på `avdelning_kod` — inte direkt på `anstälid_id` ❌
+`avdelning_kod` beror på `anställd_id` ✅  
+`avdelning_namn` beror på `avdelning_kod` — inte direkt på `anställd_id` ❌
 
-Det är ett **transitivt beroende**: `anstälid_id → avdelning_kod → avdelning_namn`.
+Det är ett **transitivt beroende**: `anställd_id → avdelning_kod → avdelning_namn`.
 
 **Konsekvenser:**
 - Om "Marknadsföring" döps om till "Brand & Marketing" måste du uppdatera alla rader för MARK-anställda
@@ -45,14 +45,14 @@ CREATE TABLE Avdelning (
     namn TEXT    NOT NULL
 );
 
-CREATE TABLE Anstälid (
+CREATE TABLE Anställd (
     id           INTEGER PRIMARY KEY,
     namn         TEXT    NOT NULL,
     avdelning_kod CHAR(4) REFERENCES Avdelning(kod)
 );
 
 INSERT INTO Avdelning VALUES ('MARK', 'Marknadsföring'), ('IT', 'IT-avdelningen');
-INSERT INTO Anstälid VALUES (1, 'Bella', 'MARK'), (2, 'Carlos', 'IT'), (3, 'Diana', 'MARK');
+INSERT INTO Anställd VALUES (1, 'Bella', 'MARK'), (2, 'Carlos', 'IT'), (3, 'Diana', 'MARK');
 ```
 
 Nu finns "Marknadsföring" på ett enda ställe. Ändrar du namnet ändrar du en rad i `Avdelning` — resten uppdateras via join.

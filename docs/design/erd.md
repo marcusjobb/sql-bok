@@ -24,7 +24,7 @@ erDiagram
         string Namn
         string Epost
     }
-    Order {
+    Orders {
         int Id PK
         int KundId FK
         date Datum
@@ -63,23 +63,23 @@ Strecken mellan entiteterna visar hur de hänger ihop. Symbolerna i ändarna ber
 
 ```mermaid
 erDiagram
-    Kund ||--o{ Order : "lägger"
-    Order ||--|{ OrderRad : "innehåller"
+    Kund ||--o{ Orders : "lägger"
+    Orders ||--|{ OrderRad : "innehåller"
     Produkt ||--o{ OrderRad : "ingår i"
     Kategori ||--o{ Produkt : "kategoriserar"
 ```
 
-`Kund ||--o{ Order` — en kund kan ha noll eller fler beställningar. Varje beställning tillhör exakt en kund.
+`Kund ||--o{ Orders` — en kund kan ha noll eller fler beställningar. Varje beställning tillhör exakt en kund.
 
-`Order ||--|{ OrderRad` — en beställning måste ha minst en orderrad. En tom beställning är meningslös.
+`Orders ||--|{ OrderRad` — en beställning måste ha minst en orderrad. En tom beställning är meningslös.
 
 ---
 
 ## Kopplingstabellen — N:M-relationer
 
-`OrderRad` är en kopplingstabell. Den löser N:M-relationen mellan `Order` och `Produkt`: en beställning kan innehålla många produkter, och en produkt kan finnas i många beställningar.
+`OrderRad` är en kopplingstabell. Den löser N:M-relationen mellan `Orders` och `Produkt`: en beställning kan innehålla många produkter, och en produkt kan finnas i många beställningar.
 
-Utan `OrderRad` skulle vi behöva lagra en lista av produkter direkt i `Order` — det bryter mot [1NF](../normalisering/1nf.md).
+Utan `OrderRad` skulle vi behöva lagra en lista av produkter direkt i `Orders` — det bryter mot [1NF](../normalisering/1nf.md).
 
 ---
 
@@ -87,8 +87,8 @@ Utan `OrderRad` skulle vi behöva lagra en lista av produkter direkt i `Order` �
 
 ```mermaid
 erDiagram
-    Kund ||--o{ Order : "lägger"
-    Order ||--|{ OrderRad : "innehåller"
+    Kund ||--o{ Orders : "lägger"
+    Orders ||--|{ OrderRad : "innehåller"
     Produkt ||--o{ OrderRad : "ingår i"
     Kategori ||--o{ Produkt : "kategoriserar"
 
@@ -97,7 +97,7 @@ erDiagram
         string Namn
         string Epost
     }
-    Order {
+    Orders {
         int Id PK
         int KundId FK
         date Datum

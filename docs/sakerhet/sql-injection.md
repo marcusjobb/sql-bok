@@ -81,7 +81,7 @@ Värdena skickas separat och databasen behandlar dem aldrig som SQL-kod — oavs
 
 Med parameteriserade frågor skickas SQL-mallen till databasen och kompileras. Värdena skickas sedan separat. Databasen vet exakt vad som är SQL och vad som är data.
 
-`admin' --` lagras som ett rent textvärde och letar inte efter en användare med det exakta namnet — istället för att avsluta strängen och lägga till SQL.
+`admin' --` behandlas som ett helt vanligt textvärde. Databasen letar efter en användare som heter exakt så, istället för att avsluta strängen och köra resten som SQL.
 
 ---
 
@@ -139,16 +139,16 @@ ORM:er (Entity Framework, Hibernate, SQLAlchemy) skyddar som standard om du anv�
 -- Fråga: vilka av dessa är säkra?
 
 -- A
-"SELECT * FROM Order WHERE id = " + orderId
+"SELECT * FROM Orders WHERE id = " + orderId
 
 -- B
-SELECT * FROM Order WHERE id = ?   -- med orderId som parameter
+SELECT * FROM Orders WHERE id = ?   -- med orderId som parameter
 
 -- C
-"SELECT * FROM Order WHERE id = " + int.Parse(orderId)   -- castat till int
+"SELECT * FROM Orders WHERE id = " + int.Parse(orderId)   -- castat till int
 
 -- D
-EXEC sp_executesql N'SELECT * FROM Order WHERE id = @id', N'@id INT', @id = @orderId
+EXEC sp_executesql N'SELECT * FROM Orders WHERE id = @id', N'@id INT', @id = @orderId
 ```
 
 A — sårbar. B — säker. C — säker (men bara för heltal). D — säker (SQL Server parameteriserad dynamisk SQL).

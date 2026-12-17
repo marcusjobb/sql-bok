@@ -42,7 +42,7 @@ Deklarera alltid `NVARCHAR` (inte `VARCHAR`) för kolumner med namn, text och an
 CREATE TABLE Kund (id INT PRIMARY KEY);
 GO   -- skicka och kör allt ovan som ett batch
 
-CREATE TABLE Order (id INT PRIMARY KEY, kund_id INT);
+CREATE TABLE Orders (id INT PRIMARY KEY, kund_id INT);
 GO
 ```
 

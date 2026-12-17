@@ -21,12 +21,12 @@ En fullt normaliserad databas kräver joins för nästan alla queries. Joins är
 ```sql
 -- Hämta ett orderkort — normaliserad databas
 SELECT o.id, k.namn, k.epost, a.gata, a.stad,
-       p.namn AS produkt, or.antal, p.pris
-FROM   Order o
+       p.namn AS produkt, rad.antal, p.pris
+FROM   Orders o
 JOIN   Kund k   ON k.id = o.kund_id
 JOIN   Adress a ON a.id = k.adress_id
-JOIN   OrderRad or ON or.order_id = o.id
-JOIN   Produkt p ON p.id = or.produkt_id
+JOIN   OrderRad rad ON rad.order_id = o.id
+JOIN   Produkt p ON p.id = rad.produkt_id
 WHERE  o.id = 42;
 ```
 
@@ -40,20 +40,20 @@ Fem tabeller, fyra joins. Fungerar utmärkt för tusen ordrar. Kan bli ett probl
 
 ```sql
 -- Normaliserat: beräkna ordertotal i varje query
-SELECT SUM(or.antal * p.pris)
-FROM   OrderRad or
-JOIN   Produkt p ON p.id = or.produkt_id
-WHERE  or.order_id = 42;
+SELECT SUM(rad.antal * p.pris)
+FROM   OrderRad rad
+JOIN   Produkt p ON p.id = rad.produkt_id
+WHERE  rad.order_id = 42;
 
--- Denormaliserat: lagra totalen i Order-tabellen
-ALTER TABLE Order ADD COLUMN total DECIMAL(10,2);
+-- Denormaliserat: lagra totalen i Orders-tabellen
+ALTER TABLE Orders ADD COLUMN total DECIMAL(10,2);
 
 -- Uppdatera vid varje ändring (trigger eller applikationskod)
-UPDATE Order SET total = (
-    SELECT SUM(or.antal * p.pris)
-    FROM   OrderRad or
-    JOIN   Produkt p ON p.id = or.produkt_id
-    WHERE  or.order_id = Order.id
+UPDATE Orders SET total = (
+    SELECT SUM(rad.antal * p.pris)
+    FROM   OrderRad rad
+    JOIN   Produkt p ON p.id = rad.produkt_id
+    WHERE  rad.order_id = Orders.id
 ) WHERE id = 42;
 ```
 
@@ -62,8 +62,8 @@ Trade-off: läsningen är O(1) istället för O(n joins), men du måste hålla `
 ### 2. Duplicera data för snabbare läsning
 
 ```sql
--- Lägg till kund_namn direkt i Order (duplicerat från Kund)
-ALTER TABLE Order ADD COLUMN kund_namn TEXT;
+-- Lägg till kund_namn direkt i Orders (duplicerat från Kund)
+ALTER TABLE Orders ADD COLUMN kund_namn TEXT;
 ```
 
 Nu kan du hämta orders utan att joina Kund. Men om kundens namn ändras måste du uppdatera båda tabellerna.

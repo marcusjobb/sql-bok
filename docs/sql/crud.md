@@ -242,10 +242,10 @@ DELETE FROM Produkt;
 
 ### Kaskadradering via foreign key
 
-Om en `Kund` raderas och du vill att deras `Order` försvinner automatiskt:
+Om en `Kund` raderas och du vill att deras `Orders` försvinner automatiskt:
 
 ```sql
-CREATE TABLE Order (
+CREATE TABLE Orders (
     id      INTEGER PRIMARY KEY,
     kund_id INTEGER REFERENCES Kund(id) ON DELETE CASCADE
 );

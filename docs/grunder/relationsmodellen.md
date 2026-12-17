@@ -16,7 +16,7 @@ erDiagram
         string namn
         string epost
     }
-    Order {
+    Orders {
         int id PK
         int kund_id FK
         date datum
@@ -33,8 +33,8 @@ erDiagram
         decimal pris
     }
 
-    Kund ||--o{ Order : "lägger"
-    Order ||--|{ OrderRad : "innehåller"
+    Kund ||--o{ Orders : "lägger"
+    Orders ||--|{ OrderRad : "innehåller"
     Produkt ||--o{ OrderRad : "ingår i"
 ```
 
@@ -66,13 +66,13 @@ En **främmande nyckel** pekar på en rad i en annan tabell. Den skapar relation
 
 ```sql
 -- Standard SQL
-CREATE TABLE Order (
+CREATE TABLE Orders (
     id      INTEGER PRIMARY KEY,
     kund_id INTEGER REFERENCES Kund(id)
 );
 ```
 
-`kund_id` i `Order` måste matcha ett `id` i `Kund` — databasen kontrollerar det automatiskt (om foreign key-stöd är aktiverat).
+`kund_id` i `Orders` måste matcha ett `id` i `Kund` — databasen kontrollerar det automatiskt (om foreign key-stöd är aktiverat).
 
 {: .note }
 SQLite aktiverar inte foreign keys som standard. Du måste köra `PRAGMA foreign_keys = ON;` i varje anslutning.
