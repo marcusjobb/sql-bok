@@ -7,6 +7,8 @@ nav_order: 44
 
 # Denormalisering
 
+Först lär man sig reglerna, sedan när man får bryta mot dem. Lite som att lägga godisskålen på köksbordet: det går snabbare att komma åt, men någon måste hålla koll.
+
 Denormalisering är att **medvetet** bryta mot normalformerna — vanligtvis för att förbättra läsprestanda. Det är ett arkitekturbeslut, inte ett misstag.
 
 {: .warning }
@@ -109,4 +111,4 @@ Triggers kan automatisera synkronisering — men triggers är osynliga och svår
 3. Kan du acceptera risken för **inkonsistens** om en uppdatering missar?
 4. Har du en plan för att hålla duplicerad data **synkroniserad**?
 
-Om svaret på 1 är nej — normalisera. Om svaret på 4 är nej — normalisera.
+Om svaret på 1 är nej: normalisera. Om svaret på 4 är nej: normalisera. Ser du mönstret? :-)

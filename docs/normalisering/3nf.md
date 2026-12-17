@@ -16,6 +16,8 @@ Enkelt sagt: varje kolumn ska berätta något om nyckeln — inte om en annan ko
 
 ---
 
+Namnet låter värre än det är. Vi tittar på en tabell så ser du det direkt.
+
 ## Problemet — transitivt beroende
 
 | anställd_id | namn | avdelning_kod | avdelning_namn |
@@ -68,6 +70,8 @@ Nu finns "Marknadsföring" på ett enda ställe. Ändrar du namnet ändrar du en
 - **3NF**: varje kolumn beror på **ingenting utom nyckeln** (inte transitivt)
 
 ---
+
+Ja, "so help me Codd" är ett skämt för databasnördar. Nu är du en av dem.
 
 ## Räcker 3NF?
 

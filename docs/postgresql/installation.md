@@ -7,6 +7,8 @@ nav_order: 91
 
 # Installation och verktyg
 
+Vi börjar lätt med att få igång Postgres. Elefanten i loggan är snällare än den ser ut.
+
 ## Docker — rekommenderat för utveckling
 
 ```bash

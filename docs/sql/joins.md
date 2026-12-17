@@ -7,6 +7,8 @@ nav_order: 22
 
 # Joins
 
+Kunderna bor i en tabell och beställningarna i en annan. Hur får vi veta vem som beställt vad? Vi bygger en bro mellan dem.
+
 En join kombinerar rader från två (eller fler) tabeller baserat på ett villkor — vanligtvis att en foreign key matchar en primary key.
 
 ```mermaid
@@ -28,7 +30,7 @@ FROM   Kund k
 INNER JOIN Orders o ON o.kund_id = k.id;
 ```
 
-Kunder utan order visas inte. Orders utan kund visas inte.
+Kunder utan order visas inte. Orders utan kund visas inte. Bara paren får komma in på dansgolvet.
 
 ```sql
 -- Kortform — INNER är standard och kan utelämnas
@@ -181,3 +183,5 @@ flowchart TD
 | FULL OUTER JOIN | ❌ | ✅ | ✅ (3.39+) | ✅ |
 | CROSS JOIN | ✅ | ✅ | ✅ | ✅ |
 | Syntax | Identisk | Identisk | Identisk | Identisk |
+
+Vad har vi lärt oss? Fråga dig först vilka rader du vill ha kvar även utan match, så väljer joinen nästan sig själv.

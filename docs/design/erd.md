@@ -13,6 +13,8 @@ Ett ER-diagram (Entity Relationship Diagram) är en ritning av databasen. Det vi
 
 ---
 
+Har du någon gång ritat en tankekarta på en servett? Då har du redan börjat. Vi tar det en ruta och ett streck i taget.
+
 ## Entiteter och attribut
 
 En **entitet** är en tabell. **Attribut** är kolumnerna. Vi markerar primärnyckeln med `PK` och främmande nycklar med `FK`.
@@ -79,7 +81,7 @@ erDiagram
 
 `OrderRad` är en kopplingstabell. Den löser N:M-relationen mellan `Orders` och `Produkt`: en beställning kan innehålla många produkter, och en produkt kan finnas i många beställningar.
 
-Utan `OrderRad` skulle vi behöva lagra en lista av produkter direkt i `Orders` — det bryter mot [1NF](../normalisering/1nf.md).
+Vad händer utan `OrderRad`? Då skulle vi behöva lagra en lista av produkter direkt i `Orders`, och det bryter mot [1NF](../normalisering/1nf.md).
 
 ---
 
@@ -133,3 +135,5 @@ erDiagram
 | MySQL Workbench | EER-diagram, reverse engineering |
 
 Mermaid är förstahandsvalet — diagrammet lever i samma repo som koden och följer med vid varje commit.
+
+Glöm inte att uppdatera diagrammet när databasen ändras. En gammal karta är värre än ingen karta alls.

@@ -11,6 +11,8 @@ SQLite är inte en server — det är ett bibliotek. Hela databasen är en enda 
 
 Det låter begränsat, men SQLite är förmodligen den mest använda databasen i världen — den sitter inbyggd i varje Android-telefon, varje iPhone, varje webbläsare, Python, och hundratals applikationer.
 
+En databas som får plats i en fil. Hur coolt är inte det?
+
 ## Kännetecken
 
 - En fil = en databas (t.ex. `myapp.db`)

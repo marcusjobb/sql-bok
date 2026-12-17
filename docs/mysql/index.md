@@ -9,7 +9,7 @@ has_children: true
 
 MySQL är världens mest använda open-source-databas. MariaDB är en fork som uppstod 2009 när Oracle köpte MySQL — API-kompatibel men med egna tillägg och en mer aktiv community.
 
-I de flesta fall kan du använda samma SQL för båda. Skillnaderna noteras per sida.
+I de flesta fall kan du använda samma SQL för båda, så du behöver inte välja sida idag. Skillnaderna noteras per sida.
 
 ## Kännetecken
 

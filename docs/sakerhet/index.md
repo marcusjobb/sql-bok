@@ -7,6 +7,8 @@ has_children: true
 
 # Säkerhet
 
+Vi börjar lugnt: ingen behöver bli säkerhetsexpert idag. Men låsa dörren ska vi kunna.
+
 En databas utan säkerhetstänk är en tidsinställd bomb. Det räcker inte att koden fungerar — den måste vara motståndskraftig mot felaktig input, obehörig åtkomst och privilegieskalering.
 
 | Sida | Innehåll |

@@ -11,6 +11,8 @@ SQL är inte bara ett frågespråk — det är ett beräkningsspråk. Du kan rä
 
 ---
 
+Din databas är alltså också en miniräknare. En väldigt stor och lite petig miniräknare.
+
 ## Aritmetik
 
 ```sql
@@ -43,7 +45,7 @@ SELECT 7 / 2;    -- Returnerar 3, inte 3.5 — heltalsdivision!
 SELECT 7 / 2.0;  -- Returnerar 3.5 — tvinga decimalresultat
 ```
 
-I alla fyra databaserna ger division av två heltal ett heltal. Gör minst en operand till decimal för att få decimalresultat.
+En lurig sak: i alla fyra databaserna ger division av två heltal ett heltal. Gör minst en operand till decimal för att få decimalresultat.
 
 ### Prioritetsordning
 
@@ -137,7 +139,7 @@ SELECT SUBSTR('Marcus', 1, 3);     -- 'Mar'  (SQLite, MySQL)
 
 ## Datumberäkningar
 
-Det stora dialekthavet — varje databas har sin egen syntax.
+Det stora dialekthavet, där varje databas har sin egen syntax. Ta med flytväst.
 
 ### Hämta dagens datum
 

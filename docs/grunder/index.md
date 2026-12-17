@@ -7,6 +7,8 @@ has_children: true
 
 # Grunder
 
+Har du gjort en lista i ett kalkylblad? Bra, då kan du redan mer om databaser än du tror.
+
 En relationsdatabas lagrar data i **tabeller** — rader och kolumner, precis som ett kalkylblad. Men till skillnad från ett kalkylblad kan en databas hantera miljontals rader, flera tabeller som refererar till varandra, och tusentals samtidiga användare — utan att tappa ett enda värde.
 
 SQL (Structured Query Language) är det språk du använder för att prata med databasen. Det ser likadant ut oavsett om du kör MySQL, PostgreSQL, SQLite eller SQL Server — med små men viktiga skillnader som den här boken fokuserar på.

@@ -11,6 +11,8 @@ Aggregatfunktioner räknar ut ett värde för en grupp rader — inte rad för r
 
 ---
 
+"Hur många?" och "hur mycket totalt?". Det är frågorna vi svarar på här.
+
 ## Grundläggande aggregatfunktioner
 
 ```sql
@@ -42,7 +44,7 @@ GROUP BY kategori
 ORDER BY snittpriser DESC;
 ```
 
-Varje kolumn i `SELECT` som inte är en aggregatfunktion måste finnas i `GROUP BY`.
+Tänk på att varje kolumn i `SELECT` som inte är en aggregatfunktion måste finnas i `GROUP BY`.
 
 ```sql
 -- Fel — namn är inte i GROUP BY och inte aggregerat

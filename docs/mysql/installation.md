@@ -7,6 +7,8 @@ nav_order: 81
 
 # Installation och verktyg
 
+Vi börjar lätt med att få igång en databas. Går något snett kan du kasta containern och börja om, inget ont skett.
+
 ## Docker — rekommenderat för utveckling
 
 ```bash

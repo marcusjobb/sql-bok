@@ -7,6 +7,8 @@ has_children: true
 
 # Normalisering
 
+Har du någon gång ändrat ett telefonnummer i en Excel-fil och sedan hittat det gamla på tre andra ställen? Då vet du redan varför det här kapitlet finns.
+
 Normalisering är processen att strukturera en databas för att minimera redundans och förhindra anomalier. En onormaliserad databas är som en enorm Excel-tabell — svår att uppdatera utan att introducera inkonsistenser.
 
 ## Vad är en anomali?

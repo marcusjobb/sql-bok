@@ -7,6 +7,8 @@ nav_order: 111
 
 # Installation och verktyg
 
+Tre varianter att välja mellan, men vi tar den enklaste vägen först: Docker. Resten kan vänta.
+
 SQL Server finns i tre varianter som är relevanta för utveckling:
 
 | Variant | Används till |

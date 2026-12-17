@@ -14,6 +14,8 @@ OWASP Top 10 listar injection som en av de mest kritiska säkerhetsriskerna. En 
 
 ---
 
+Vad händer om någon skriver SQL i ett fält där du väntade dig ett namn? Oh Noes!.. lugnt, vi löser det. Först tittar vi på hur det går till.
+
 ## Hur det fungerar
 
 Tänk dig ett enkelt inloggningsformulär:
@@ -45,7 +47,7 @@ Angripare skriver `'; DROP TABLE Anvandare; --`:
 SELECT * FROM Anvandare WHERE namn = ''; DROP TABLE Anvandare; --' AND losenord = '...'
 ```
 
-Hela tabellen raderas.
+Hela tabellen raderas. Yoda here is not.
 
 ---
 
@@ -132,6 +134,8 @@ Parameteriserade frågor är det primära skyddet. Komplettera med:
 ORM:er (Entity Framework, Hibernate, SQLAlchemy) skyddar som standard om du använder deras frågemetoder — men dynamisk SQL inuti en ORM är lika sårbar. Kolla alltid hur queries byggs.
 
 ---
+
+Vad har vi lärt oss? Data är data och SQL är SQL, och vi låter dem aldrig blandas i samma sträng.
 
 ## Testa sig själv
 

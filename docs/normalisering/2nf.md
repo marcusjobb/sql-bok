@@ -30,7 +30,7 @@ Fortsätter från 1NF-exemplet:
 
 Primärnyckeln är `(order_id, produkt)`.
 
-**Problemet:** `kund` och `kund_stad` beror bara på `order_id` — inte på `produkt`. Det är ett **partiellt beroende**.
+**Problemet:** Ser du att Bella bor i Göteborg tre gånger om? `kund` och `kund_stad` beror bara på `order_id`, inte på `produkt`. Det är ett **partiellt beroende**.
 
 **Konsekvenser:**
 - Om Bella flyttar till Malmö måste du uppdatera tre rader — och om du missar en har du inkonsistent data

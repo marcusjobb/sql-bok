@@ -11,6 +11,8 @@ En backup du aldrig behöver är bortkastad tid. En backup du saknar när du beh
 
 Den goda nyheten: backup är tekniskt enkelt. Det som kräver disciplin är att faktiskt göra det regelbundet, spara kopiorna på rätt ställe, och testa återställning innan du behöver den på riktigt.
 
+Och om det redan har gått illa? Andas. Det är just därför vi övar på det här *innan*.
+
 ## 3-2-1-regeln
 
 Det finns en tumregel som alla databasproffs levt efter i decennier:
@@ -228,7 +230,7 @@ SQL Server Agent i SSMS (SQL Server Management Studio) hanterar schemalagda jobb
 
 En backup du aldrig testat är ingen backup — den kan vara korrupt, eller återställningsproceduren kan ha ett fel du aldrig märkt.
 
-Testa restore i en testmiljö minst en gång i månaden.
+Testa restore i en testmiljö minst en gång i månaden. Glöm inte det, framtida du kommer att tacka dig.
 
 ```bash
 # SQLite — restore till annan fil och kontrollräkna

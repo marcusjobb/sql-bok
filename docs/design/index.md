@@ -7,6 +7,8 @@ has_children: true
 
 # Databasdesign
 
+Innan man bygger ett hus ritar man det. Samma sak här, fast med färre takpannor.
+
 Normalisering är reglerna — design är konsten att tillämpa dem på ett verkligt problem. Det handlar om att modellera verkligheten som tabeller och relationer innan en enda rad SQL skrivs.
 
 | Kapitel | Innehåll |

@@ -7,6 +7,8 @@ nav_order: 11
 
 # Relationsmodellen
 
+Tänk dig ett kalkylblad för varje sak du vill hålla reda på, och så bygger vi broar mellan dem. Det är i stort sett hela idén.
+
 En relationsdatabas organiserar data i **tabeller**. Varje tabell representerar en sak — produkter, kunder, beställningar. Tabellerna kopplas ihop via nycklar.
 
 ```mermaid
@@ -75,13 +77,13 @@ CREATE TABLE Orders (
 `kund_id` i `Orders` måste matcha ett `id` i `Kund` — databasen kontrollerar det automatiskt (om foreign key-stöd är aktiverat).
 
 {: .note }
-SQLite aktiverar inte foreign keys som standard. Du måste köra `PRAGMA foreign_keys = ON;` i varje anslutning.
+Glöm inte: SQLite aktiverar inte foreign keys som standard. Du måste köra `PRAGMA foreign_keys = ON;` i varje anslutning.
 
 ## NULL — frånvaron av ett värde
 
 `NULL` är inte noll, inte en tom sträng, inte `false`. Det är **okänt**. En kund utan registrerat telefonnummer har `NULL` i telefonkolumnen — inte `""`.
 
-Det påverkar hur du filtrerar:
+Och här kommer en lurig sak. `NULL` påverkar hur du filtrerar:
 
 ```sql
 -- Fel — returnerar alltid tomt

@@ -11,7 +11,7 @@ has_children: true
 {: .important }
 **Det här är inte en kurs.** Det är ett uppslagsverk. Du förväntas inte läsa det från början till slut — du använder det när du kör fast, när du glömt syntaxen, eller när du undrar vad som skiljer MySQL från PostgreSQL.
 
-Hitta det du söker, förstå det, gå tillbaka till databasen.
+Hitta det du söker, förstå det, gå tillbaka till databasen. Och glömt syntaxen har vi alla gjort, det är därför du och den här boken är här.
 
 ---
 
@@ -45,7 +45,7 @@ SQL Server     →  T-SQL och Microsofts egenheter
 | [Scenarios](scenarios/) | Konkreta problem och hur du löser dem |
 | [Ordlista](ordlista/) | Alla termer samlade för snabbslagning |
 
-Använd sökfunktionen (överst till höger) eller menyn till vänster.
+Använd sökfunktionen (överst till höger) eller menyn till vänster. Vet du inte vad det du söker heter? Börja i ordlistan.
 
 ---
 

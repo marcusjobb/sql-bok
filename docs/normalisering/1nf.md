@@ -7,6 +7,8 @@ nav_order: 41
 
 # Första normalformen (1NF)
 
+En cell, en sak. Det är egentligen hela hemligheten, resten av sidan visar vad som händer när man fuskar.
+
 En tabell är i 1NF om:
 
 1. Varje kolumn innehåller **atomiska värden** — ett värde, inte en lista
@@ -52,7 +54,7 @@ INSERT INTO OrderRad VALUES
 (3, 'Diana',  'Socker');
 ```
 
-Nu är varje cell atomisk. Men — `kund` är fortfarande redundant (upprepas för varje orderrad). Det löser vi i 2NF.
+Sådärja, nu är varje cell atomisk. Men… `kund` är fortfarande redundant (upprepas för varje orderrad). La du märke till det? Det löser vi i 2NF.
 
 ---
 

@@ -7,6 +7,8 @@ nav_order: 26
 
 # Transaktioner
 
+Du för över pengar till en kompis, och strömmen går precis mitt i. Vart tog pengarna vägen? Det är den frågan transaktioner svarar på.
+
 En transaktion är en grupp SQL-satser som behandlas som **en enda enhet** — antingen lyckas alla, eller misslyckas alla. Det finns inget "hälften gjort".
 
 ```sql
@@ -152,3 +154,5 @@ MySQL, PostgreSQL och SQL Server detekterar deadlocks automatiskt. SQLite hanter
 - Håll transaktioner korta — långa transaktioner ökar risken för deadlocks
 - Fånga undantag och kör `ROLLBACK` vid fel
 - Välj isolationsnivå baserat på behov — lägre nivå = bättre prestanda, högre = bättre korrekthet
+
+Vad har vi lärt oss? Allt eller inget, håll det kort, och `ROLLBACK` när det går snett.

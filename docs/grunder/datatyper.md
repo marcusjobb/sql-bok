@@ -9,6 +9,8 @@ nav_order: 12
 
 Varje kolumn i en databas har en datatyp — den bestämmer vad som kan lagras och hur mycket utrymme det tar. Typsystemet skiljer sig märkbart mellan databaserna.
 
+Vilken låda ska grejerna ligga i? Ett tal, en text eller ett datum? Det är frågan du svarar på varje gång du skapar en kolumn.
+
 ## Heltal
 
 | Typ | MySQL | PostgreSQL | SQLite | SQL Server |
@@ -28,7 +30,7 @@ SQLite är speciellt — den har bara en intern heltaltyp (`INTEGER`) och lagrar
 | Flytpunkt | `FLOAT` / `DOUBLE` | `REAL` / `DOUBLE PRECISION` | `REAL` | `FLOAT` / `REAL` |
 
 {: .warning }
-`FLOAT` och `DOUBLE` är **inte exakta** — de avrundas binärt. Lagra aldrig pengar som float. Använd `DECIMAL(10,2)` för belopp.
+Tänk på att `FLOAT` och `DOUBLE` **inte är exakta**, de avrundas binärt. Lagra aldrig pengar som float, för någon kommer att räkna ören. Använd `DECIMAL(10,2)` för belopp.
 
 ## Text
 

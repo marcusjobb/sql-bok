@@ -7,7 +7,7 @@ nav_order: 101
 
 # Installation och verktyg
 
-SQLite är inte en server du installerar — det är ett bibliotek som länkas in i din applikation. I de flesta fall behöver du inte installera något alls.
+SQLite är inte en server du installerar, det är ett bibliotek som länkas in i din applikation. I de flesta fall behöver du inte installera något alls. Ja, det är dagens enklaste installation.
 
 ## Inbyggt stöd
 

@@ -7,6 +7,8 @@ has_children: true
 
 # SQL
 
+Fyra databaser, ett språk med lite olika dialekter. Ungefär som svenskan i Göteborg och Skåne, man förstår varandra för det mesta.
+
 Det här avsnittet täcker SQL-kärnan — de satser och konstruktioner som finns i alla fyra databaserna. Varje sida börjar med **standard SQL** (närmast ANSI-standarden) och markerar sedan dialektskillnader tydligt.
 
 ```

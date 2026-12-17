@@ -38,7 +38,7 @@ CREATE TABLE Produkt (
 
 ## Citattecken
 
-PostgreSQL skiljer på enkla och dubbla citattecken:
+En lurig sak som biter de flesta minst en gång: PostgreSQL skiljer på enkla och dubbla citattecken.
 - `'text'` — strängvärde
 - `"KolumnNamn"` — identifierare (kolumn- eller tabellnamn)
 

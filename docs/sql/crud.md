@@ -7,6 +7,8 @@ nav_order: 21
 
 # CRUD
 
+Skapa, läsa, ändra, ta bort. Nästan allt du gör med en databas är någon av de fyra, så det här är en bra sida att känna sig hemma på.
+
 De fyra grundoperationerna i SQL kallas CRUD — Create, Read, Update, Delete. I SQL-termer: `INSERT`, `SELECT`, `UPDATE`, `DELETE`.
 
 ---
@@ -179,7 +181,7 @@ WHERE  kategori = 'Kaffe';
 ```
 
 {: .warning }
-`UPDATE` utan `WHERE` ändrar **alla rader** i tabellen. Kontrollera alltid att du har rätt `WHERE`-villkor — kör en `SELECT` med samma villkor först.
+Tänk på att `UPDATE` utan `WHERE` ändrar **alla rader** i tabellen. Kontrollera alltid att du har rätt `WHERE`-villkor, kör en `SELECT` med samma villkor först.
 
 ### Uppdatera baserat på en annan tabell
 
@@ -226,7 +228,7 @@ WHERE pris < 10;
 ```
 
 {: .warning }
-`DELETE` utan `WHERE` tar bort **alla rader** — tabellen finns kvar, men är tom. Det är `DROP TABLE` som tar bort hela tabellen.
+`DELETE` utan `WHERE` tar bort **alla rader**. Tabellen finns kvar, men är tom, och det brukar märkas ganska snabbt. Det är `DROP TABLE` som tar bort hela tabellen.
 
 ### TRUNCATE — snabb tömning
 
