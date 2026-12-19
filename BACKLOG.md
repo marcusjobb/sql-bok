@@ -29,3 +29,9 @@ Raderna fanns som länkar i avsnittens indexsidor men sidorna saknades (länkkon
 ## Gjort
 
 - [x] 2026-12-19: SQL-kommandon (tutorialspår), constraints, databaser, tabeller, databastyper, dataformat, ordlista, dbdiagram flyttade hit från kodböckerna.
+- [x] 2026-12-19: Dependabot. astro 5 → 7 (`content.config.ts` med glob-loader), vite, sharp, undici m.fl. uppdaterade. 46 varningar → 4 moderate. Mergat i PR #4.
+- [x] 2026-12-19: Temafärg. Cyan `#00a1b0` från portalen i stället för git-bokens röda (PR #5).
+
+## Öppet
+
+- **Dependabot, blockerat uppströms:** `css-what` (moderate) via `astro > svgo > css-select`. Ingen patch i astro 7-linjen, och `npm audit fix --force` nedgraderar astro. Kolla igen när svgo eller css-select släpper en fix.
