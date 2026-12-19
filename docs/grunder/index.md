@@ -15,7 +15,14 @@ SQL (Structured Query Language) är det språk du använder för att prata med d
 
 | Sida | Innehåll |
 |------|---------|
+| [Varför databaser?](varfor-databaser.md) | Vad en databas ger dig som en fil inte gör |
 | [Relationsmodellen](relationsmodellen/) | Tabeller, rader, kolumner, primärnycklar och främmande nycklar |
 | [Datatyper](datatyper/) | TEXT, INTEGER, DATE och vad varje databas kallar dem |
+| [Databaser](databaser.md) | Skapa, byta namn på och ta bort databaser |
+| [Tabeller](tabeller.md) | Skapa, fylla och ändra tabeller i fyra databaser |
+| [Constraints](constraints.md) | Regler som stoppar skräpdata: PK, FK, NOT NULL, UNIQUE, CHECK, DEFAULT |
+| [Databastyper](databastyper.md) | SQLite, MySQL, PostgreSQL och SQL Server jämförda |
+| [Dataformat](dataformat.md) | JSON, XML, CSV och BSON |
+| [Ordlista](ordlista.md) | Ordförklaringar |
 | [Verktyg](verktyg/) | DB Browser, DBeaver, pgAdmin, SSMS — vilket verktyg till vilken databas |
 | [Testa dig själv](testa-dig-sjalv/) | Kontrollera att du hänger med |

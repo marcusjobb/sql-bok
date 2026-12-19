@@ -2,7 +2,7 @@
 title: Joins
 description: "INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, CROSS JOIN, SELF JOIN — hur tabeller kopplas ihop, med dialektskillnader."
 parent: SQL
-nav_order: 22
+nav_order: 50
 ---
 
 # Joins

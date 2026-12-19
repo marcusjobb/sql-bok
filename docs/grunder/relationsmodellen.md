@@ -107,4 +107,4 @@ Databasen kan kontrollera att data är korrekt — inte din applikation:
 | `CHECK` | Godkänd om ett villkor är sant |
 | `DEFAULT` | Standardvärde om inget anges |
 
-Mer om varje begränsning finns i [SQL → Begränsningar](../sql/begransningar/).
+Mer om varje begränsning finns i [SQL → Begränsningar](constraints.md).

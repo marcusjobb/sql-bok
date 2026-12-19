@@ -2,7 +2,7 @@
 title: Beräkningar
 description: "SQL som miniräknare — aritmetik, strängoperationer, datumberäkningar och inbyggda funktioner. Med dialektskillnader för MySQL, PostgreSQL, SQLite och SQL Server."
 parent: SQL
-nav_order: 24
+nav_order: 90
 ---
 
 # Beräkningar

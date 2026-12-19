@@ -18,13 +18,17 @@ Dialekter    = variationer, tillägg och begränsningar per databas
 
 | Sida | Innehåll |
 |------|---------|
-| [CRUD](crud/) | SELECT, INSERT, UPDATE, DELETE |
-| [Joins](joins/) | INNER, LEFT, RIGHT, FULL OUTER, CROSS, SELF |
-| [Aggregation](aggregation/) | COUNT, SUM, AVG, MIN, MAX, GROUP BY, HAVING |
-| [Beräkningar](berakningar/) | Aritmetik, strängfunktioner, datumberäkningar, CASE, COALESCE |
-| [Underfrågor](underfragor/) | Subqueries, correlated subqueries, EXISTS |
+| [Övningsdata](ovningsdata.md) | Tabellerna som exemplen i boken använder |
+| [CRUD](crud.md) | SELECT, INSERT, UPDATE, DELETE |
+| [WHERE](where.md) | Filtrera rader: jämförelser, AND/OR, LIKE, IN, BETWEEN, NULL |
+| [ORDER BY](order-by.md) | Sortera och begränsa med LIMIT |
+| [Joins](joins.md) | INNER, LEFT, RIGHT, FULL OUTER, CROSS, SELF |
+| [Aggregation](aggregation.md) | COUNT, SUM, AVG, MIN, MAX, GROUP BY, HAVING |
+| [Beräkningar](berakningar.md) | Aritmetik, strängfunktioner, datumberäkningar, CASE |
+| [COALESCE](coalesce.md) | Byt ut NULL mot ett värde |
+| [Underfrågor](subquery.md) | Subqueries, correlated subqueries, EXISTS |
 | [Vyer](vyer/) | CREATE VIEW, uppdateringsbara vyer |
 | [Index](index-sidor/) | CREATE INDEX, sammansatta index, när index hjälper |
-| [Transaktioner](transaktioner/) | ACID, BEGIN, COMMIT, ROLLBACK, SAVEPOINT |
-| [Begränsningar](begransningar/) | NOT NULL, UNIQUE, CHECK, DEFAULT, FOREIGN KEY |
+| [Transaktioner](transaktioner.md) | ACID, BEGIN, COMMIT, ROLLBACK, SAVEPOINT |
+| [Begränsningar](../grunder/constraints.md) | NOT NULL, UNIQUE, CHECK, DEFAULT, FOREIGN KEY |
 | [Testa dig själv](testa-dig-sjalv/) | Övningsfrågor som täcker hela avsnittet |

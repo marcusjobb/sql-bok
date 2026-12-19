@@ -2,7 +2,7 @@
 title: Aggregation
 description: "COUNT, SUM, AVG, MIN, MAX, GROUP BY och HAVING — sammanställa och gruppera data i SQL."
 parent: SQL
-nav_order: 23
+nav_order: 60
 ---
 
 # Aggregation

@@ -43,7 +43,7 @@ SQL Server     →  T-SQL och Microsofts egenheter
 | [SQLite](sqlite/) | SQLite — inbyggt, lätt, och förvånansvärt kapabelt |
 | [SQL Server](sqlserver/) | T-SQL — Microsoft-dialekten, Azure SQL |
 | [Scenarios](scenarios/) | Konkreta problem och hur du löser dem |
-| [Ordlista](ordlista/) | Alla termer samlade för snabbslagning |
+| [Ordlista](grunder/ordlista.md) | Alla termer samlade för snabbslagning |
 
 Använd sökfunktionen (överst till höger) eller menyn till vänster. Vet du inte vad det du söker heter? Börja i ordlistan.
 

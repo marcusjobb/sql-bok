@@ -2,7 +2,7 @@
 title: CRUD
 description: "SELECT, INSERT, UPDATE, DELETE — de fyra grundoperationerna i SQL. Med dialektjämförelser för MySQL, PostgreSQL, SQLite och SQL Server."
 parent: SQL
-nav_order: 21
+nav_order: 20
 ---
 
 # CRUD

@@ -2,7 +2,7 @@
 title: Transaktioner
 description: "ACID, BEGIN, COMMIT, ROLLBACK och SAVEPOINT — hur databaser garanterar dataintegritet vid fel och konkurrerande skrivningar."
 parent: SQL
-nav_order: 26
+nav_order: 100
 ---
 
 # Transaktioner
