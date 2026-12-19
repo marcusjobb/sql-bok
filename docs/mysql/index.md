@@ -56,6 +56,3 @@ CREATE DATABASE mydb
 |------|---------|
 | [Installation](installation/) | Docker, native, konfiguration |
 | [Datatyper](../grunder/datatyper.md) | MySQL-specifika typer och skillnader |
-| [Lagrade procedurer](stored-procedures/) | CREATE PROCEDURE, IN/OUT-parametrar |
-| [Triggers](triggers/) | BEFORE/AFTER INSERT/UPDATE/DELETE |
-| [Testa dig själv](testa-dig-sjalv/) | Övningar |

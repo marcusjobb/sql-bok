@@ -83,6 +83,3 @@ Azure SQL Database är en fullt hanterad version av SQL Server i molnet — samm
 |------|---------|
 | [Installation](installation/) | Docker, Azure SQL, SSMS |
 | [Datatyper](../grunder/datatyper.md) | NVARCHAR, UNIQUEIDENTIFIER, BIT, DATETIME2 |
-| [Lagrade procedurer](stored-procedures/) | CREATE PROCEDURE, TRY/CATCH, OUTPUT-parametrar |
-| [Window functions](window-functions/) | ROW_NUMBER, RANK, DENSE_RANK, LAG, LEAD |
-| [Testa dig själv](testa-dig-sjalv/) | Övningar |

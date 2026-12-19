@@ -24,5 +24,3 @@ SQL (Structured Query Language) är det språk du använder för att prata med d
 | [Databastyper](databastyper.md) | SQLite, MySQL, PostgreSQL och SQL Server jämförda |
 | [Dataformat](dataformat.md) | JSON, XML, CSV och BSON |
 | [Ordlista](ordlista.md) | Ordförklaringar |
-| [Verktyg](verktyg/) | DB Browser, DBeaver, pgAdmin, SSMS — vilket verktyg till vilken databas |
-| [Testa dig själv](testa-dig-sjalv/) | Kontrollera att du hänger med |

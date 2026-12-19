@@ -71,4 +71,3 @@ Utan detta ignoreras alla `REFERENCES`-definitioner och ON DELETE CASCADE funger
 | [Installation](installation/) | Inbyggt, DB Browser, CLI |
 | [Datatyper](../grunder/datatyper.md) | Storage classes, type affinity |
 | [Begränsningar](../grunder/constraints.md) | Vad SQLite inte stödjer (och workarounds) |
-| [Testa dig själv](testa-dig-sjalv/) | Övningar |

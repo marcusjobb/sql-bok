@@ -1,7 +1,6 @@
 ---
 title: SQL
 description: "Det här är inte en kurs. Det är ett uppslagsverk om SQL och relationsdatabaser — med djupgående jämförelser mellan MySQL, PostgreSQL, SQLite och SQL Server."
-layout: home
 nav_order: 1
 has_children: true
 ---
@@ -43,7 +42,6 @@ SQL Server     →  T-SQL och Microsofts egenheter
 | [PostgreSQL](postgresql/) | PostgreSQL — window functions, CTE, JSONB, extensions |
 | [SQLite](sqlite/) | SQLite — inbyggt, lätt, och förvånansvärt kapabelt |
 | [SQL Server](sqlserver/) | T-SQL — Microsoft-dialekten, Azure SQL |
-| [Scenarios](scenarios/) | Konkreta problem och hur du löser dem |
 | [Ordlista](grunder/ordlista.md) | Alla termer samlade för snabbslagning |
 
 Använd sökfunktionen (överst till höger) eller menyn till vänster. Vet du inte vad det du söker heter? Börja i ordlistan.

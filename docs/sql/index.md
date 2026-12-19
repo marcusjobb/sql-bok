@@ -25,8 +25,5 @@ Dialekter    = variationer, tillägg och begränsningar per databas
 | [Beräkningar](berakningar.md) | Aritmetik, strängfunktioner, datumberäkningar, CASE |
 | [COALESCE](../sql-kommandon/coalesce.md) | Byt ut NULL mot ett värde |
 | [Underfrågor](../sql-kommandon/subquery.md) | Subqueries, correlated subqueries, EXISTS |
-| [Vyer](vyer/) | CREATE VIEW, uppdateringsbara vyer |
-| [Index](index-sidor/) | CREATE INDEX, sammansatta index, när index hjälper |
 | [Transaktioner](transaktioner.md) | ACID, BEGIN, COMMIT, ROLLBACK, SAVEPOINT |
 | [Begränsningar](../grunder/constraints.md) | NOT NULL, UNIQUE, CHECK, DEFAULT, FOREIGN KEY |
-| [Testa dig själv](testa-dig-sjalv/) | Övningsfrågor som täcker hela avsnittet |

@@ -67,7 +67,3 @@ MySQL är mer permissivt och tillåter ibland dubbla citattecken för strängar.
 |------|---------|
 | [Installation](installation/) | Docker, pg_hba.conf, psql |
 | [Datatyper](../grunder/datatyper.md) | UUID, JSONB, arrays, tsvector |
-| [Window functions](window-functions/) | OVER, PARTITION BY, RANK, LAG, LEAD |
-| [CTE](cte/) | WITH ... AS — common table expressions |
-| [Extensions](extensions/) | pg_trgm, PostGIS, pgcrypto |
-| [Testa dig själv](testa-dig-sjalv/) | Övningar |
