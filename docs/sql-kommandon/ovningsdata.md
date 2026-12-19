@@ -2,7 +2,7 @@
 title: "Övningsdata"
 description: "Skriptet som skapar tabellerna person och village som alla sidor om SQL-kommandon använder."
 author: Marcus Ackre Medina
-parent: SQL
+parent: SQL-kommandon
 nav_order: 10
 ---
 
@@ -74,7 +74,7 @@ De två `DROP TABLE IF EXISTS` i början gör att du kan köra skriptet igen nä
 
 `person.village_id` **pekar på** `village.id`. Det kallas en **främmande nyckel** (foreign key).
 
-Två saker är där med flit, och du kommer att få nytta av dem på [JOIN](joins.md)-sidan:
+Två saker är där med flit, och du kommer att få nytta av dem på [JOIN](join.md)-sidan:
 
 - **David bor ingenstans** (`village_id` är `NULL`)
 - **Ingen bor i Morotsby**

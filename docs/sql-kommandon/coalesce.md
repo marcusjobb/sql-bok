@@ -2,8 +2,8 @@
 title: "COALESCE"
 description: "COALESCE ger ett reservvärde när något är NULL. Om reservvärden i resultat, COALESCE(SUM(...), 0), text som försvinner och NULLIF."
 author: Marcus Ackre Medina
-parent: SQL
-nav_order: 80
+parent: SQL-kommandon
+nav_order: 90
 ---
 
 # COALESCE: ett reservvärde för NULL
@@ -315,4 +315,4 @@ Utan `COALESCE` hade Davids hela mening blivit `NULL`.
 
 ---
 
-Föregående: [Subquery](subquery.md) · [Tillbaka till översikten](index.md) · Nästa: [INSERT](crud.md#insert--skriva-data)
+Föregående: [Subquery](subquery.md) · [Tillbaka till översikten](index.md) · Nästa: [INSERT](insert.md)

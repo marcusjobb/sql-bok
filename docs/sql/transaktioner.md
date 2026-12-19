@@ -7,6 +7,14 @@ nav_order: 100
 
 # Transaktioner
 
+## Problemet utan transaktioner
+
+En banköverföring kräver två operationer: dra från konto A, lägg till på konto B. Vad händer om strömmen går ut exakt mellan de två?
+
+Pengarna är dragna från A men aldrig insatta på B. Ingen av kontona stämmer, och ingenting indikerar att något gick fel.
+
+Det är problemet som transaktioner löser.
+
 Du för över pengar till en kompis, och strömmen går precis mitt i. Vart tog pengarna vägen? Det är den frågan transaktioner svarar på.
 
 En transaktion är en grupp SQL-satser som behandlas som **en enda enhet** — antingen lyckas alla, eller misslyckas alla. Det finns inget "hälften gjort".

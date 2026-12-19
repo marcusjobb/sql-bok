@@ -34,6 +34,7 @@ SQL Server     →  T-SQL och Microsofts egenheter
 | Avsnitt | Innehåll |
 |---------|---------|
 | [Grunder](grunder/) | Relationsdatabaser, tabeller, nycklar, datatyper, verktyg |
+| [SQL-kommandon](sql-kommandon/) | Steg för steg med övningar: SELECT, WHERE, JOIN, INSERT, UPDATE, DELETE |
 | [SQL](sql/) | SELECT, INSERT, UPDATE, DELETE, joins, aggregation — dialektneutralt |
 | [Normalisering](normalisering/) | 1NF, 2NF, 3NF och när du medvetet bryter mot dem |
 | [Design](design/) | ER-diagram, relationer, junction-tabeller |

@@ -2,8 +2,8 @@
 title: "Subquery"
 description: "En fråga inuti en fråga. Om subqueries som ger ett värde eller en lista, och korrelerade subqueries."
 author: Marcus Ackre Medina
-parent: SQL
-nav_order: 70
+parent: SQL-kommandon
+nav_order: 80
 ---
 
 # Subquery: en fråga inuti en fråga
@@ -60,7 +60,7 @@ Resultatet är Anna och Cissi.
 1. Den inre frågan ger alla id för byar som börjar på L, alltså `1`
 2. Den yttre frågan blir `WHERE village_id IN (1)`
 
-Samma fråga kan skrivas med en [JOIN](joins.md):
+Samma fråga kan skrivas med en [JOIN](join.md):
 
 ```sql
 SELECT p.name
@@ -73,7 +73,7 @@ Båda fungerar. Subqueryn läses ofta mer som en mening ("personer vars by finns
 
 ## Hitta raden med det största värdet
 
-På sidan [Aggregatfunktioner](aggregation.md) såg du att `SELECT name, MAX(gold)` inte fungerar i de flesta databaser. Med en subquery går det utmärkt:
+På sidan [Aggregatfunktioner](aggregat.md) såg du att `SELECT name, MAX(gold)` inte fungerar i de flesta databaser. Med en subquery går det utmärkt:
 
 ```sql
 SELECT name, gold FROM person
@@ -258,4 +258,4 @@ Det är bra att veta, men skriv gärna `AND p.village_id IS NOT NULL` ändå. D�
 
 ---
 
-Föregående: [JOIN](joins.md) · [Tillbaka till översikten](index.md) · Nästa: [COALESCE](coalesce.md)
+Föregående: [JOIN](join.md) · [Tillbaka till översikten](index.md) · Nästa: [COALESCE](coalesce.md)

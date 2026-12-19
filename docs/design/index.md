@@ -14,3 +14,4 @@ Normalisering är reglerna — design är konsten att tillämpa dem på ett verk
 | Kapitel | Innehåll |
 |---------|---------|
 | [ERD-diagram](erd.md) | Rita databasen — entiteter, attribut, relationer och kardinalitet |
+| [Rita databasen med dbdiagram.io](dbdiagram.md) | Steg för steg i dbdiagram.io, med Mermaid som alternativ |

@@ -40,3 +40,53 @@ flowchart TD
     C -->|"Ta bort transitiva\nberoenden"| D["3NF"]
     D -->|"Medveten avvikelse\npå verklig data"| E["Denormalisering"]
 ```
+
+## Praktiskt exempel — orderdatabas
+
+Onormaliserad:
+```
+| OrderId | CustomerName | KundEmail        | Product | Price |
+|---------|----------|------------------|---------|------|
+| 1       | Pelle    | pelle@example.see | Book     | 199  |
+| 2       | Pelle    | pelle@example.see | Pen   | 25   |
+| 3       | Kalle    | kalle@example.see | Book     | 199  |
+```
+
+Normaliserad (3NF):
+```sql
+CREATE TABLE Customers (
+    CustomerId  INTEGER PRIMARY KEY,
+    Name    TEXT,
+    Email   TEXT
+);
+
+CREATE TABLE Products (
+    ProductId  INTEGER PRIMARY KEY,
+    Name       TEXT,
+    Price       DECIMAL
+);
+
+CREATE TABLE Orders (
+    OrderId   INTEGER PRIMARY KEY,
+    CustomerId    INTEGER REFERENCES Customers,
+    ProductId INTEGER REFERENCES Products
+);
+```
+
+Nu uppdateras Pelles e-post på ett ställe. Produktpriset ändras på ett ställe. Inga anomalier.
+
+När du medvetet bryter mot reglerna står på sidan [Denormalisering](denormalisering.md).
+
+## Högre normalformer
+
+Utöver 1NF–3NF finns BCNF (Boyce-Codd), 4NF och 5NF. De hanterar kantfall som uppstår i tabeller med flera kandidatnycklar eller flervärdesberoenden. De flesta praktiska databaser behöver aldrig gå längre än 3NF.
+
+---
+
+Fick du huvudvärk av alla NF? Fråga dig bara: står samma sak på två ställen?
+
+## Övningar
+
+1. Givet en onormaliserad tabell med kundbeställningar — identifiera alla anomalier och normalisera till 3NF.
+2. Skapa ett databasschema för ett enkelt bibliotekssystem (böcker, exemplar, låntagare, lån) i 3NF.
+3. Argumentera för eller emot denormalisering i ett rapportsystem som kör dagliga aggregeringar över 10 miljoner rader.

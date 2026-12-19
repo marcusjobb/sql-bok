@@ -2,7 +2,7 @@
 title: "WHERE"
 description: "WHERE väljer vilka rader som ska visas. Om jämförelser, AND, OR, IN, LIKE, BETWEEN och NULL."
 author: Marcus Ackre Medina
-parent: SQL
+parent: SQL-kommandon
 nav_order: 30
 ---
 
@@ -16,7 +16,7 @@ Det är `WHERE` som gör det.
 
 ## Vad gör WHERE?
 
-[SELECT](crud.md#select--läsa-data) väljer **kolumner**. `WHERE` väljer **rader**.
+[SELECT](select.md) väljer **kolumner**. `WHERE` väljer **rader**.
 
 Tänk dig `WHERE` som en **dörrvakt**. Varje rad kommer fram till dörren en i taget. Dörrvakten tittar på villkoret och svarar ja eller nej, och bara de rader som får ett ja kommer in i resultatet.
 
@@ -396,4 +396,4 @@ Det här är en av de vanligaste buggarna i riktig SQL. Den syns inte förrän d
 
 ---
 
-Föregående: [SELECT](crud.md#select--läsa-data) · [Tillbaka till översikten](index.md) · Nästa: [ORDER BY](order-by.md)
+Föregående: [SELECT](select.md) · [Tillbaka till översikten](index.md) · Nästa: [ORDER BY](order-by.md)

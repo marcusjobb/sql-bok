@@ -2,7 +2,7 @@
 title: "ORDER BY"
 description: "ORDER BY sorterar resultatet och LIMIT begränsar det. Om ASC, DESC, flera kolumner, NULL och OFFSET."
 author: Marcus Ackre Medina
-parent: SQL
+parent: SQL-kommandon
 nav_order: 40
 ---
 
@@ -247,4 +247,4 @@ Tänk på vad som hade hänt om två personer hade haft lika mycket guld. Då ä
 
 ---
 
-Föregående: [WHERE](where.md) · [Tillbaka till översikten](index.md) · Nästa: [Aggregatfunktioner](aggregation.md)
+Föregående: [WHERE](where.md) · [Tillbaka till översikten](index.md) · Nästa: [Aggregatfunktioner](aggregat.md)

@@ -18,15 +18,13 @@ Dialekter    = variationer, tillägg och begränsningar per databas
 
 | Sida | Innehåll |
 |------|---------|
-| [Övningsdata](ovningsdata.md) | Tabellerna som exemplen i boken använder |
 | [CRUD](crud.md) | SELECT, INSERT, UPDATE, DELETE |
-| [WHERE](where.md) | Filtrera rader: jämförelser, AND/OR, LIKE, IN, BETWEEN, NULL |
-| [ORDER BY](order-by.md) | Sortera och begränsa med LIMIT |
+| [SQL-kommandon](../sql-kommandon/index.md) | Steg för steg med övningar: SELECT, WHERE, ORDER BY, aggregat, GROUP BY, JOIN, INSERT, UPDATE, DELETE |
 | [Joins](joins.md) | INNER, LEFT, RIGHT, FULL OUTER, CROSS, SELF |
 | [Aggregation](aggregation.md) | COUNT, SUM, AVG, MIN, MAX, GROUP BY, HAVING |
 | [Beräkningar](berakningar.md) | Aritmetik, strängfunktioner, datumberäkningar, CASE |
-| [COALESCE](coalesce.md) | Byt ut NULL mot ett värde |
-| [Underfrågor](subquery.md) | Subqueries, correlated subqueries, EXISTS |
+| [COALESCE](../sql-kommandon/coalesce.md) | Byt ut NULL mot ett värde |
+| [Underfrågor](../sql-kommandon/subquery.md) | Subqueries, correlated subqueries, EXISTS |
 | [Vyer](vyer/) | CREATE VIEW, uppdateringsbara vyer |
 | [Index](index-sidor/) | CREATE INDEX, sammansatta index, när index hjälper |
 | [Transaktioner](transaktioner.md) | ACID, BEGIN, COMMIT, ROLLBACK, SAVEPOINT |
